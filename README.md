@@ -1,2 +1,1 @@
-# My Project
-This is my first GitHub project.
+Checking the README
